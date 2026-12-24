@@ -10,7 +10,7 @@ An Android app for the realme Watch 5, meant to replace realme Link for daily us
 | Find watch, stay connected, calls, find phone | Work on the owner's watch (2026-12-23) |
 | Notifications | Notification access was only allowed after the first try; to be confirmed |
 | Buzz before turns | New in 0.5.0; not tried on the watch |
-| Health sync | Steps match the watch (owner, 2026-12-23); sleep, heart rate and the rest not confirmed one by one |
+| Health sync | Steps (2026-12-23) and sleep (2026-12-24) match the watch; heart rate and the rest not confirmed one by one |
 | History, CSV | Work on the simulated phone |
 | Workouts, routes, GPX, automatic detection | New in 0.7.0; tested with made-up workouts, not tried on the watch |
 | Step goal, heart-rate measuring, move and drink reminders | New in 0.6.0; not tried on the watch |
@@ -18,8 +18,8 @@ An Android app for the realme Watch 5, meant to replace realme Link for daily us
 | Phone page, music player, list of the watch's apps | New in 0.9.0; tested on a simulated phone with a pretend watch, not tried on the watch |
 | Music controls, call pairing | Work on the owner's watch (2026-12-23) |
 | Alarms | Work on the owner's watch: one added in the app rang (2026-12-24) |
-| Sleep, blood oxygen, stress, HRV and loudness pages | New in 0.10.0; tested with made-up readings. The loudness record was only recognised by its header, so records that do not match their own totals are left out |
-| Recording a workout with the phone | Tested with a simulated GPS; since 0.12.0 it is saved every minute |
+| Sleep, blood oxygen, stress, HRV and loudness pages | Sleep matches the watch (2026-12-24); the others are tested with made-up readings only. The loudness record was only recognised by its header, so records that do not match their own totals are left out |
+| Recording a workout with the phone | Works on the owner's phone (2026-12-24); saved every minute since 0.12.0 |
 | Camera from the watch | Works on the owner's watch (2026-12-24) |
 | Google Maps directions | Arrows work on the owner's watch with 0.12.0 (2026-12-24) |
 | Notes, recent calls as a message | Work on the owner's watch (2026-12-24) |
@@ -27,6 +27,25 @@ An Android app for the realme Watch 5, meant to replace realme Link for daily us
 | Photo faces | Work on the owner's watch (2026-12-24) |
 | Battery history, Health Connect | New in 0.11.0; tested on a simulated phone, not confirmed on the owner's phone |
 | Contacts, quick replies, weather, watch faces page | New in 0.8.0; tested with a pretend watch on a simulated phone, not tried on the watch |
+
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="../docs/screenshots/today.png" width="200" alt="Steps, sleep and heart rate for the day"><br>Today</td>
+<td align="center"><img src="../docs/screenshots/sleep.png" width="200" alt="Sleep stages for one night"><br>Sleep</td>
+<td align="center"><img src="../docs/screenshots/workouts.png" width="200" alt="List of recorded workouts"><br>Workouts</td>
+<td align="center"><img src="../docs/screenshots/directions.png" width="200" alt="Next turn from Google Maps: left in 200 m"><br>Directions</td>
+</tr>
+<tr>
+<td align="center"><img src="../docs/screenshots/photo-face.png" width="200" alt="Making a watch face from a photo"><br>Photo face</td>
+<td align="center"><img src="../docs/screenshots/music.png" width="200" alt="Playing a song stored on the phone"><br>Music player</td>
+<td align="center"><img src="../docs/screenshots/calls.png" width="200" alt="Recent calls"><br>Phone</td>
+<td align="center"><img src="../docs/screenshots/battery.png" width="200" alt="Watch battery over 7 days"><br>Battery</td>
+</tr>
+</table>
+
+Taken on a simulated phone with made-up data.
 
 ## Install
 

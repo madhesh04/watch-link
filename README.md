@@ -2,6 +2,25 @@
 
 Investigation of the Realme Watch 5 (RMW2501) as an open development platform. Brief: [Init.md](Init.md). Evidence gathered 2026-12-22.
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/today.png" width="200" alt="Steps, sleep and heart rate for the day"><br>Today</td>
+<td align="center"><img src="docs/screenshots/sleep.png" width="200" alt="Sleep stages for one night"><br>Sleep</td>
+<td align="center"><img src="docs/screenshots/workouts.png" width="200" alt="List of recorded workouts"><br>Workouts</td>
+<td align="center"><img src="docs/screenshots/directions.png" width="200" alt="Next turn from Google Maps: left in 200 m"><br>Directions</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/photo-face.png" width="200" alt="Making a watch face from a photo"><br>Photo face</td>
+<td align="center"><img src="docs/screenshots/music.png" width="200" alt="Playing a song stored on the phone"><br>Music player</td>
+<td align="center"><img src="docs/screenshots/calls.png" width="200" alt="Recent calls"><br>Phone</td>
+<td align="center"><img src="docs/screenshots/battery.png" width="200" alt="Watch battery over 7 days"><br>Battery</td>
+</tr>
+</table>
+
+Taken on a simulated phone with made-up data.
+
 ## Final feasibility assessment
 
 **A useful custom ecosystem is achievable now, from the phone side. A custom operating system is not achievable today, and may never be on this unit.**
