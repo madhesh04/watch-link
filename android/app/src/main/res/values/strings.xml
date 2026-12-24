@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Watch Link</string>
+    <string name="link_channel">Watch connection</string>
+    <string name="link_connected">Watch connected</string>
+    <string name="link_waiting">Waiting for the watch</string>
+    <string name="link_ringing">Your watch is looking for this phone</string>
+    <string name="osmand_following">Following your route</string>
+    <string name="record_channel">Workout recording</string>
+    <string name="recording">Recording your workout</string>
+    <string name="camera_channel">Camera from the watch</string>
+    <string name="camera_asked">Your watch wants the camera</string>
+    <string name="camera_tap">Tap to open it</string>
+    <string name="to_note">Note for the watch</string>
+    <string name="stop">Stop</string>
+    <string name="music_channel">Music player</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next_song">Next song</string>
+    <string name="previous_song">Previous song</string>
+    <string name="stop_ringing">Stop ringing</string>
+    <string name="incoming_call">Incoming call</string>
+    <string name="metres">%1$d m</string>
+    <!-- In the order of Directions.Arrow. -->
+    <string-array name="turns">
+        <item>Next turn</item>
+        <item>Straight on</item>
+        <item>Left</item>
+        <item>Slight left</item>
+        <item>Sharp left</item>
+        <item>Right</item>
+        <item>Slight right</item>
+        <item>Sharp right</item>
+        <item>Keep left</item>
+        <item>Keep right</item>
+        <item>U-turn</item>
+        <item>U-turn to the right</item>
+        <item>Off route</item>
+        <item>Roundabout</item>
+        <item>Straight on</item>
+    </string-array>
+</resources>

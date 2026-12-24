@@ -1,0 +1,14 @@
+# Built files
+*.apk
+build/
+.gradle/
+.kotlin/
+local.properties
+
+# Temporary test helpers
+android/app/src/debug/
+
+# Keys and logs
+*.jks
+*.keystore
+*.log
