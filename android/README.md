@@ -135,4 +135,4 @@ Needs JDK 21 and the Android SDK at `C:\Android\sdk` (see `local.properties`).
 
     .\gradlew.bat testDebugUnitTest assembleRelease
 
-Protocol facts come from the [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge) project (AGPL-3.0), whose source was read while writing this. The code here was written separately, but get licensing advice before distributing it under other terms.
+Protocol facts come from the [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge) project (AGPL-3.0), whose source was read while writing this. The code here was written separately and is published under the same licence, [AGPL-3.0](../LICENSE).

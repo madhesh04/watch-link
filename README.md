@@ -66,6 +66,10 @@ Investigation of the Realme Watch 5 (RMW2501) as an open development platform. B
 - No firmware was downloaded or changed. Watch Link sends only the commands on its allowed list, none of which touch firmware.
 - Do not flash anything built for another ATS3085-family watch.
 
+## Licence
+
+Copyright (C) 2026 Madhesh P. Watch Link is free software under the [GNU Affero General Public License v3.0](LICENSE), without any warranty. It is not affiliated with realme.
+
 ## Contributors
 
 - **Madhesh P** ([@madhesh04](https://github.com/madhesh04)): project owner, requirements and testing on the watch
