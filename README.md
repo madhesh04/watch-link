@@ -52,7 +52,7 @@ Investigation of the Realme Watch 5 (RMW2501) as an open development platform. B
 
 ## Android app
 
-[Watch Link](android/README.md), version 0.11.0. Working on the owner's Watch 5 (2026-12-23): pairing, battery, firmware version, messages, the full-screen directions face, find watch and phone, calls, music controls, saving an alarm, staying connected and step sync. Built but not yet tried on the watch: calling from the Phone page through the watch, contacts, quick replies, the weather name, the camera button, loudness, notes, Google Maps directions, recording a workout with the phone, call pairing, adding and deleting faces from the app, workouts and routes, health reminders, and live directions from OsmAnd.
+[Watch Link](android/README.md), version 0.12.0. Working on the owner's Watch 5 (2026-12-24): pairing, battery, firmware version, messages, the full-screen directions face, find watch and phone, calls, music controls, alarms, photo faces, the camera button, notes, recent calls, Google Maps arrows, staying connected and step sync. Built but not yet tried on the watch: calling from the Phone page through the watch, contacts, quick replies, the weather name, loudness, recording a workout with the phone, call pairing, adding faces from a file, workouts and routes, health reminders, and live directions from OsmAnd.
 
 ## Do these first
 

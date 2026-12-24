@@ -19,9 +19,9 @@ An Android app for the realme Watch 5, meant to replace realme Link for daily us
 | Music controls, call pairing | Work on the owner's watch (2026-12-23) |
 | Alarms | Work on the owner's watch: one added in the app rang (2026-12-24) |
 | Sleep, blood oxygen, stress, HRV and loudness pages | New in 0.10.0; tested with made-up readings. The loudness record was only recognised by its header, so records that do not match their own totals are left out |
-| Recording a workout with the phone | New in 0.10.0; tested with a simulated GPS |
+| Recording a workout with the phone | Tested with a simulated GPS; since 0.12.0 it is saved every minute |
 | Camera from the watch | Works on the owner's watch (2026-12-24) |
-| Google Maps directions | New in 0.10.0; tested with made-up turns, not with a real route |
+| Google Maps directions | Arrows work on the owner's watch with 0.12.0 (2026-12-24) |
 | Notes, recent calls as a message | Work on the owner's watch (2026-12-24) |
 | Name of the weather place | New in 0.10.0; tested on a simulated phone, not confirmed on the watch |
 | Photo faces | Work on the owner's watch (2026-12-24) |
@@ -42,6 +42,11 @@ If something fails, open **Watch > Connection log** and copy it. The log leaves 
 
 Android blocks it for apps from outside a store. Open the phone's App info for Watch Link, tap the three dots, choose **Allow restricted settings**, then try the switch again.
 
+## New in 0.12.0
+
+- **Google Maps**: its notification names the road but not the direction, which is only in the arrow picture. Watch Link now reads the direction from the shape of that picture (`MapsShape.kt`): left, right, slight, sharp, U-turn, forks and roundabouts. All nine pictures collected from Google Maps 11.71 are read correctly. A picture it cannot read shows as a dot, and can be named under Directions > Its arrows. A roundabout shows no exit. Right at a turn, Google Maps leaves the distance out; that now counts as 0.
+- **Recording a workout** is saved every minute, so a recording that Android cuts short is kept up to its last minute.
+
 ## New in 0.11.0
 
 - **Photo face** (Watch faces > Make a face from a photo) builds a face file on the phone: the photo, the time, and if wanted the date, steps and battery. It uses only items and fields seen in faces made for this watch, and travels the same way as the Directions face. The watch may show a single-digit day or a 12-hour time without a leading zero, which would shift them a little.
@@ -54,7 +59,7 @@ Android blocks it for apps from outside a store. Open the phone's App info for W
 - **Health pages**: tap a card on Today for a day, 7 days or 30 days. Watch Link shows what the watch measured. It cannot start an SpO2 measurement, and it gives no sleep score because the watch does not send one it can read.
 - **Record a workout** uses the phone's GPS, so it needs the precise location while recording. Nothing is recorded unless started. Heart rate is added from what the watch measured in that time.
 - **Camera** takes a photo when the watch's camera button or a volume button is pressed while the camera page is open. Android does not let an app open itself from the background, so then a notification appears to tap. Photos go to Pictures/Watch Link.
-- **Google Maps** has no official way to share directions. Watch Link reads the notification it shows while navigating, so an update of Maps can break this. The text often leaves out the direction, so turn pictures are remembered from texts that do name it, or named by hand under **Its arrows**. Until then the watch shows a dot with the distance. If no turns arrive, turn off Live updates in the Maps notification settings.
+- **Google Maps** has no official way to share directions. Watch Link reads the notification it shows while navigating, so an update of Maps can break this. How it reads the direction changed in 0.12.0, see above. If no turns arrive, turn off Live updates in the Maps notification settings.
 - **Notes** from another app come in through Share, or by selecting text and choosing **Note for the watch**. Android and the notes app do not let other apps read the notes directly. On the watch they appear as messages.
 - **Send recent calls to the watch** sends the latest calls as one message, because the watch's own call log cannot be written.
 
